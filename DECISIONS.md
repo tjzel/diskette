@@ -64,3 +64,10 @@
   - `SMAppService.mainApp` is Apple's modern, zero-helper-bundle API for registering a bundled `.app` as a Login Item without installing legacy `~/Library/LaunchAgents` plists.
   - Abstracting `SMAppService` behind `LoginItemControlling` keeps toggle/approval/unbundled transitions unit-testable in `swift test`.
   - Guarding on `Bundle.main.bundleIdentifier != nil` disables the toggle gracefully during bare CLI runs (`swift run`) while enabling it inside the signed `Diskette.app` bundle.
+
+## 9. Generated App Icon (`AppIcon.icns`) from Editable SVG
+
+- **Decision**: Maintain the app icon source as `designs/app-icon.svg` (reusing the Variant B 3.5" floppy silhouette inside a macOS squircle) and generate `Contents/Resources/AppIcon.icns` at bundle time in `scripts/build-app.sh` using built-in `qlmanage`, `sips`, and `iconutil`.
+- **Why**:
+  - Keeps a single editable vector source in Git instead of committing binary `.icns` blobs that drift out of sync with design updates.
+  - Relies exclusively on stock macOS command-line tools with zero third-party build dependencies.
