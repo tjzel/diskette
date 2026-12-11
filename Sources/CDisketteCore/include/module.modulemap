@@ -1,0 +1,4 @@
+module CDisketteCore {
+    header "diskette_core.h"
+    export *
+}

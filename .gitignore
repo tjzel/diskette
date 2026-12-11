@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+build/
+rust/diskette-core/target/
+.DS_Store

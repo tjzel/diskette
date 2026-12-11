@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="tile-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D3342"/>
+      <stop offset="100%" stop-color="#151821"/>
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="fill-bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7CD4FD"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <filter id="tile-shadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#tile-shadow)">
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#tile-bg)"/>
+    <rect x="103" y="103" width="818" height="818" rx="182" fill="none" stroke="url(#tile-rim)" stroke-width="6"/>
+  </g>
+
+  <g transform="translate(262, 262) scale(31.25)">
+    <path d="M2,0.5 H11.5 L15.5,4.5 V14 C15.5,15 14.8,15.5 13.8,15.5 H2 C1,15.5 0.5,14.8 0.5,13.8 V2.2 C0.5,1.2 1,0.5 2,0.5 Z" fill="#1E2330" stroke="#F4F7FC" stroke-width="1.1" stroke-linejoin="round"/>
+    <rect x="4" y="0.7" width="6.5" height="4.2" rx="0.6" fill="#2A3142" stroke="#F4F7FC" stroke-width="0.9"/>
+    <rect x="8.2" y="1.7" width="1.1" height="2.2" rx="0.25" fill="#F4F7FC"/>
+    <rect x="3" y="7.5" width="10" height="6.8" rx="1" fill="#131722" stroke="#F4F7FC" stroke-width="0.7" stroke-opacity="0.5"/>
+    <rect x="3.55" y="9.1" width="8.9" height="4.7" rx="0.55" fill="url(#fill-bar)"/>
+  </g>
+</svg>

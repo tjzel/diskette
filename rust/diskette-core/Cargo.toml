@@ -1,0 +1,8 @@
+[package]
+name = "diskette-core"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "diskette_core"
+crate-type = ["staticlib", "rlib"]

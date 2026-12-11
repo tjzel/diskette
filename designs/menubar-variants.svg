@@ -1,0 +1,360 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1120" width="1120" height="1120">
+  <defs>
+    <style>
+      .bg { fill: #0F1115; }
+      .card { fill: #171A21; stroke: #272C37; stroke-width: 1; }
+      .bar-dark { fill: #232732; stroke: #333948; stroke-width: 1; }
+      .bar-light { fill: #E9ECF2; stroke: #CFD5E0; stroke-width: 1; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-size: 24px; font-weight: 700; fill: #F4F6FA; }
+      .subtitle { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; font-size: 13px; fill: #8E97A8; }
+      .vtitle { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; font-size: 15px; font-weight: 600; fill: #EEF1F7; }
+      .vdesc { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; font-size: 12px; fill: #8B94A6; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; font-size: 11px; font-weight: 600; fill: #7E8799; letter-spacing: 0.4px; }
+      .pct-dark { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 600; fill: #F5F7FA; }
+      .pct-light { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 600; fill: #181B22; }
+      .pct-crit-dark { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 600; fill: #FF5B50; }
+      .pct-crit-light { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 600; fill: #D92B20; }
+      .pct-micro-dark { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 10px; font-weight: 700; fill: #F5F7FA; }
+      .pct-micro-light { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 10px; font-weight: 700; fill: #181B22; }
+      .pct-micro-crit-dark { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 10px; font-weight: 700; fill: #FF5B50; }
+      .pct-micro-crit-light { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 10px; font-weight: 700; fill: #D92B20; }
+      .pct-in-dark { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 10.5px; font-weight: 700; fill: #F5F7FA; }
+      .pct-in-light { font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: 10.5px; font-weight: 700; fill: #181B22; }
+      .sys-dark { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; font-size: 13px; font-weight: 500; fill: #E7EBF2; }
+      .badge { fill: #232A38; stroke: #364156; stroke-width: 1; }
+      .badge-txt { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; font-size: 11px; font-weight: 600; fill: #A9C2F5; }
+      .note-title { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; font-size: 12.5px; font-weight: 600; fill: #DCE2EE; }
+      .note-body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; font-size: 11.5px; fill: #8E97A8; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="1120" class="bg"/>
+
+  <text x="40" y="54" class="title">Diskette — Menu Bar Indicator Designs</text>
+  <text x="40" y="78" class="subtitle">Editable vector concepts (1.6x preview in cards, 1:1 macOS menu bar context below). States: Normal (42%), Warning (84%), Critical (94%).</text>
+
+  <g transform="translate(40, 106)">
+    <rect width="505" height="290" rx="14" class="card"/>
+    <text x="24" y="34" class="vtitle">Variant A — Drive Capsule + Percentage</text>
+    <text x="24" y="54" class="vdesc">Horizontal fill pill with LED dot (no battery nub) + monospaced %</text>
+    <rect x="415" y="18" width="66" height="22" rx="11" class="badge"/>
+    <text x="448" y="33" text-anchor="middle" class="badge-txt">~62 pt</text>
+
+    <text x="24" y="88" class="label">DARK MENU BAR (1.6X PREVIEW)</text>
+    <rect x="24" y="98" width="457" height="60" rx="10" class="bar-dark"/>
+
+    <g transform="translate(48, 114) scale(1.6)">
+      <rect x="0" y="0" width="28" height="14" rx="3.5" fill="none" stroke="#F5F7FA" stroke-width="1.3"/>
+      <rect x="2.2" y="2.2" width="10.2" height="9.6" rx="1.8" fill="#F5F7FA"/>
+      <circle cx="23.5" cy="7" r="1.1" fill="#F5F7FA" opacity="0.55"/>
+      <text x="33" y="11.5" class="pct-dark">42%</text>
+    </g>
+
+    <g transform="translate(198, 114) scale(1.6)">
+      <rect x="0" y="0" width="28" height="14" rx="3.5" fill="none" stroke="#F5F7FA" stroke-width="1.3"/>
+      <rect x="2.2" y="2.2" width="19.8" height="9.6" rx="1.8" fill="#FF9F0A"/>
+      <text x="33" y="11.5" class="pct-dark">84%</text>
+    </g>
+
+    <g transform="translate(348, 114) scale(1.6)">
+      <rect x="0" y="0" width="28" height="14" rx="3.5" fill="none" stroke="#FF5B50" stroke-width="1.3"/>
+      <rect x="2.2" y="2.2" width="22.4" height="9.6" rx="1.8" fill="#FF453A"/>
+      <text x="33" y="11.5" class="pct-crit-dark">94%</text>
+    </g>
+
+    <text x="24" y="184" class="label">LIGHT MENU BAR (1.6X PREVIEW)</text>
+    <rect x="24" y="194" width="457" height="60" rx="10" class="bar-light"/>
+
+    <g transform="translate(48, 210) scale(1.6)">
+      <rect x="0" y="0" width="28" height="14" rx="3.5" fill="none" stroke="#181B22" stroke-width="1.3"/>
+      <rect x="2.2" y="2.2" width="10.2" height="9.6" rx="1.8" fill="#181B22"/>
+      <circle cx="23.5" cy="7" r="1.1" fill="#181B22" opacity="0.45"/>
+      <text x="33" y="11.5" class="pct-light">42%</text>
+    </g>
+
+    <g transform="translate(198, 210) scale(1.6)">
+      <rect x="0" y="0" width="28" height="14" rx="3.5" fill="none" stroke="#181B22" stroke-width="1.3"/>
+      <rect x="2.2" y="2.2" width="19.8" height="9.6" rx="1.8" fill="#D97706"/>
+      <text x="33" y="11.5" class="pct-light">84%</text>
+    </g>
+
+    <g transform="translate(348, 210) scale(1.6)">
+      <rect x="0" y="0" width="28" height="14" rx="3.5" fill="none" stroke="#D92B20" stroke-width="1.3"/>
+      <rect x="2.2" y="2.2" width="22.4" height="9.6" rx="1.8" fill="#DC2626"/>
+      <text x="33" y="11.5" class="pct-crit-light">94%</text>
+    </g>
+  </g>
+
+  <g transform="translate(575, 106)">
+    <rect width="505" height="290" rx="14" class="card"/>
+    <text x="24" y="34" class="vtitle">Variant B — Floppy Diskette Gauge + Percentage</text>
+    <text x="24" y="54" class="vdesc">Signature 3.5" diskette icon whose label window fills bottom-to-top</text>
+    <rect x="415" y="18" width="66" height="22" rx="11" class="badge"/>
+    <text x="448" y="33" text-anchor="middle" class="badge-txt">~52 pt</text>
+
+    <text x="24" y="88" class="label">DARK MENU BAR (1.6X PREVIEW)</text>
+    <rect x="24" y="98" width="457" height="60" rx="10" class="bar-dark"/>
+
+    <g transform="translate(54, 112) scale(1.6)">
+      <path d="M2,0.5 H11.5 L15.5,4.5 V14 C15.5,15 14.8,15.5 13.8,15.5 H2 C1,15.5 0.5,14.8 0.5,13.8 V2.2 C0.5,1.2 1,0.5 2,0.5 Z" fill="none" stroke="#F5F7FA" stroke-width="1.25" stroke-linejoin="round"/>
+      <rect x="4" y="0.7" width="6.5" height="4.2" rx="0.6" fill="none" stroke="#F5F7FA" stroke-width="1"/>
+      <rect x="8.2" y="1.7" width="1.1" height="2.2" fill="#F5F7FA"/>
+      <rect x="3" y="7.5" width="10" height="7.6" rx="1" fill="none" stroke="#F5F7FA" stroke-width="0.9" opacity="0.5"/>
+      <rect x="3.5" y="11.7" width="9" height="3.1" rx="0.5" fill="#F5F7FA"/>
+      <text x="20.5" y="12.5" class="pct-dark">42%</text>
+    </g>
+
+    <g transform="translate(204, 112) scale(1.6)">
+      <path d="M2,0.5 H11.5 L15.5,4.5 V14 C15.5,15 14.8,15.5 13.8,15.5 H2 C1,15.5 0.5,14.8 0.5,13.8 V2.2 C0.5,1.2 1,0.5 2,0.5 Z" fill="none" stroke="#F5F7FA" stroke-width="1.25" stroke-linejoin="round"/>
+      <rect x="4" y="0.7" width="6.5" height="4.2" rx="0.6" fill="none" stroke="#F5F7FA" stroke-width="1"/>
+      <rect x="8.2" y="1.7" width="1.1" height="2.2" fill="#F5F7FA"/>
+      <rect x="3" y="7.5" width="10" height="7.6" rx="1" fill="none" stroke="#F5F7FA" stroke-width="0.9" opacity="0.5"/>
+      <rect x="3.5" y="8.8" width="9" height="6.0" rx="0.5" fill="#FF9F0A"/>
+      <text x="20.5" y="12.5" class="pct-dark">84%</text>
+    </g>
+
+    <g transform="translate(354, 112) scale(1.6)">
+      <path d="M2,0.5 H11.5 L15.5,4.5 V14 C15.5,15 14.8,15.5 13.8,15.5 H2 C1,15.5 0.5,14.8 0.5,13.8 V2.2 C0.5,1.2 1,0.5 2,0.5 Z" fill="none" stroke="#FF5B50" stroke-width="1.25" stroke-linejoin="round"/>
+      <rect x="4" y="0.7" width="6.5" height="4.2" rx="0.6" fill="none" stroke="#FF5B50" stroke-width="1"/>
+      <rect x="8.2" y="1.7" width="1.1" height="2.2" fill="#FF5B50"/>
+      <rect x="3" y="7.5" width="10" height="7.6" rx="1" fill="none" stroke="#FF5B50" stroke-width="0.9" opacity="0.6"/>
+      <rect x="3.5" y="7.9" width="9" height="6.9" rx="0.5" fill="#FF453A"/>
+      <text x="20.5" y="12.5" class="pct-crit-dark">94%</text>
+    </g>
+
+    <text x="24" y="184" class="label">LIGHT MENU BAR (1.6X PREVIEW)</text>
+    <rect x="24" y="194" width="457" height="60" rx="10" class="bar-light"/>
+
+    <g transform="translate(54, 208) scale(1.6)">
+      <path d="M2,0.5 H11.5 L15.5,4.5 V14 C15.5,15 14.8,15.5 13.8,15.5 H2 C1,15.5 0.5,14.8 0.5,13.8 V2.2 C0.5,1.2 1,0.5 2,0.5 Z" fill="none" stroke="#181B22" stroke-width="1.25" stroke-linejoin="round"/>
+      <rect x="4" y="0.7" width="6.5" height="4.2" rx="0.6" fill="none" stroke="#181B22" stroke-width="1"/>
+      <rect x="8.2" y="1.7" width="1.1" height="2.2" fill="#181B22"/>
+      <rect x="3" y="7.5" width="10" height="7.6" rx="1" fill="none" stroke="#181B22" stroke-width="0.9" opacity="0.4"/>
+      <rect x="3.5" y="11.7" width="9" height="3.1" rx="0.5" fill="#181B22"/>
+      <text x="20.5" y="12.5" class="pct-light">42%</text>
+    </g>
+
+    <g transform="translate(204, 208) scale(1.6)">
+      <path d="M2,0.5 H11.5 L15.5,4.5 V14 C15.5,15 14.8,15.5 13.8,15.5 H2 C1,15.5 0.5,14.8 0.5,13.8 V2.2 C0.5,1.2 1,0.5 2,0.5 Z" fill="none" stroke="#181B22" stroke-width="1.25" stroke-linejoin="round"/>
+      <rect x="4" y="0.7" width="6.5" height="4.2" rx="0.6" fill="none" stroke="#181B22" stroke-width="1"/>
+      <rect x="8.2" y="1.7" width="1.1" height="2.2" fill="#181B22"/>
+      <rect x="3" y="7.5" width="10" height="7.6" rx="1" fill="none" stroke="#181B22" stroke-width="0.9" opacity="0.4"/>
+      <rect x="3.5" y="8.8" width="9" height="6.0" rx="0.5" fill="#D97706"/>
+      <text x="20.5" y="12.5" class="pct-light">84%</text>
+    </g>
+
+    <g transform="translate(354, 208) scale(1.6)">
+      <path d="M2,0.5 H11.5 L15.5,4.5 V14 C15.5,15 14.8,15.5 13.8,15.5 H2 C1,15.5 0.5,14.8 0.5,13.8 V2.2 C0.5,1.2 1,0.5 2,0.5 Z" fill="none" stroke="#D92B20" stroke-width="1.25" stroke-linejoin="round"/>
+      <rect x="4" y="0.7" width="6.5" height="4.2" rx="0.6" fill="none" stroke="#D92B20" stroke-width="1"/>
+      <rect x="8.2" y="1.7" width="1.1" height="2.2" fill="#D92B20"/>
+      <rect x="3" y="7.5" width="10" height="7.6" rx="1" fill="none" stroke="#D92B20" stroke-width="0.9" opacity="0.5"/>
+      <rect x="3.5" y="7.9" width="9" height="6.9" rx="0.5" fill="#DC2626"/>
+      <text x="20.5" y="12.5" class="pct-crit-light">94%</text>
+    </g>
+  </g>
+
+  <g transform="translate(40, 420)">
+    <rect width="505" height="290" rx="14" class="card"/>
+    <text x="24" y="34" class="vtitle">Variant C — Inline Pill (Number Inside Gauge)</text>
+    <text x="24" y="54" class="vdesc">Ultra-compact notch-friendly pill; fill bar sits behind percentage</text>
+    <rect x="415" y="18" width="66" height="22" rx="11" class="badge"/>
+    <text x="448" y="33" text-anchor="middle" class="badge-txt">~38 pt</text>
+
+    <text x="24" y="88" class="label">DARK MENU BAR (1.6X PREVIEW)</text>
+    <rect x="24" y="98" width="457" height="60" rx="10" class="bar-dark"/>
+
+    <g transform="translate(68, 113) scale(1.6)">
+      <rect x="0" y="0" width="38" height="15" rx="4" fill="#323846" stroke="#F5F7FA" stroke-width="1.15" stroke-opacity="0.7"/>
+      <rect x="1.5" y="1.5" width="14.7" height="12" rx="2.6" fill="#5A647A"/>
+      <text x="19" y="11.1" text-anchor="middle" class="pct-in-dark">42%</text>
+    </g>
+
+    <g transform="translate(218, 113) scale(1.6)">
+      <rect x="0" y="0" width="38" height="15" rx="4" fill="#323846" stroke="#FF9F0A" stroke-width="1.15"/>
+      <rect x="1.5" y="1.5" width="29.4" height="12" rx="2.6" fill="#C47400"/>
+      <text x="19" y="11.1" text-anchor="middle" class="pct-in-dark">84%</text>
+    </g>
+
+    <g transform="translate(368, 113) scale(1.6)">
+      <rect x="0" y="0" width="38" height="15" rx="4" fill="#323846" stroke="#FF453A" stroke-width="1.15"/>
+      <rect x="1.5" y="1.5" width="32.9" height="12" rx="2.6" fill="#C92A22"/>
+      <text x="19" y="11.1" text-anchor="middle" class="pct-in-dark">94%</text>
+    </g>
+
+    <text x="24" y="184" class="label">LIGHT MENU BAR (1.6X PREVIEW)</text>
+    <rect x="24" y="194" width="457" height="60" rx="10" class="bar-light"/>
+
+    <g transform="translate(68, 209) scale(1.6)">
+      <rect x="0" y="0" width="38" height="15" rx="4" fill="#D5DBE6" stroke="#181B22" stroke-width="1.15" stroke-opacity="0.55"/>
+      <rect x="1.5" y="1.5" width="14.7" height="12" rx="2.6" fill="#9AA4B8"/>
+      <text x="19" y="11.1" text-anchor="middle" class="pct-in-light">42%</text>
+    </g>
+
+    <g transform="translate(218, 209) scale(1.6)">
+      <rect x="0" y="0" width="38" height="15" rx="4" fill="#FDE8C8" stroke="#D97706" stroke-width="1.15"/>
+      <rect x="1.5" y="1.5" width="29.4" height="12" rx="2.6" fill="#F59E0B"/>
+      <text x="19" y="11.1" text-anchor="middle" class="pct-in-light">84%</text>
+    </g>
+
+    <g transform="translate(368, 209) scale(1.6)">
+      <rect x="0" y="0" width="38" height="15" rx="4" fill="#FAD4D2" stroke="#DC2626" stroke-width="1.15"/>
+      <rect x="1.5" y="1.5" width="32.9" height="12" rx="2.6" fill="#EF4444"/>
+      <text x="19" y="11.1" text-anchor="middle" class="pct-in-dark">94%</text>
+    </g>
+  </g>
+
+  <g transform="translate(575, 420)">
+    <rect width="505" height="290" rx="14" class="card"/>
+    <text x="24" y="34" class="vtitle">Variant D — Stacked Micro-Bar Under Percentage</text>
+    <text x="24" y="54" class="vdesc">Crisp percentage on top with a sleek horizontal bar directly below</text>
+    <rect x="415" y="18" width="66" height="22" rx="11" class="badge"/>
+    <text x="448" y="33" text-anchor="middle" class="badge-txt">~30 pt</text>
+
+    <text x="24" y="88" class="label">DARK MENU BAR (1.6X PREVIEW)</text>
+    <rect x="24" y="98" width="457" height="60" rx="10" class="bar-dark"/>
+
+    <g transform="translate(76, 112) scale(1.6)">
+      <text x="14" y="9.2" text-anchor="middle" class="pct-micro-dark">42%</text>
+      <rect x="0" y="12" width="28" height="4" rx="2" fill="#F5F7FA" opacity="0.22"/>
+      <rect x="0" y="12" width="11.8" height="4" rx="2" fill="#F5F7FA"/>
+    </g>
+
+    <g transform="translate(226, 112) scale(1.6)">
+      <text x="14" y="9.2" text-anchor="middle" class="pct-micro-dark">84%</text>
+      <rect x="0" y="12" width="28" height="4" rx="2" fill="#F5F7FA" opacity="0.22"/>
+      <rect x="0" y="12" width="23.5" height="4" rx="2" fill="#FF9F0A"/>
+    </g>
+
+    <g transform="translate(376, 112) scale(1.6)">
+      <text x="14" y="9.2" text-anchor="middle" class="pct-micro-crit-dark">94%</text>
+      <rect x="0" y="12" width="28" height="4" rx="2" fill="#FF453A" opacity="0.28"/>
+      <rect x="0" y="12" width="26.3" height="4" rx="2" fill="#FF453A"/>
+    </g>
+
+    <text x="24" y="184" class="label">LIGHT MENU BAR (1.6X PREVIEW)</text>
+    <rect x="24" y="194" width="457" height="60" rx="10" class="bar-light"/>
+
+    <g transform="translate(76, 208) scale(1.6)">
+      <text x="14" y="9.2" text-anchor="middle" class="pct-micro-light">42%</text>
+      <rect x="0" y="12" width="28" height="4" rx="2" fill="#181B22" opacity="0.18"/>
+      <rect x="0" y="12" width="11.8" height="4" rx="2" fill="#181B22"/>
+    </g>
+
+    <g transform="translate(226, 208) scale(1.6)">
+      <text x="14" y="9.2" text-anchor="middle" class="pct-micro-light">84%</text>
+      <rect x="0" y="12" width="28" height="4" rx="2" fill="#181B22" opacity="0.18"/>
+      <rect x="0" y="12" width="23.5" height="4" rx="2" fill="#D97706"/>
+    </g>
+
+    <g transform="translate(376, 208) scale(1.6)">
+      <text x="14" y="9.2" text-anchor="middle" class="pct-micro-crit-light">94%</text>
+      <rect x="0" y="12" width="28" height="4" rx="2" fill="#DC2626" opacity="0.22"/>
+      <rect x="0" y="12" width="26.3" height="4" rx="2" fill="#DC2626"/>
+    </g>
+  </g>
+
+  <g transform="translate(40, 734)">
+    <rect width="1040" height="236" rx="14" class="card"/>
+    <text x="24" y="34" class="vtitle">1:1 macOS Menu Bar Context (Side-by-Side With Native Battery)</text>
+    <text x="24" y="54" class="vdesc">True menu bar proportions showing each variant at 74% (normal) next to macOS Battery 88%, Wi-Fi, and Clock</text>
+
+    <g transform="translate(24, 76)">
+      <text x="0" y="18" class="label">VARIANT A</text>
+      <rect x="92" y="0" width="900" height="28" rx="6" class="bar-dark"/>
+      <g transform="translate(690, 7)">
+        <rect x="0" y="0" width="28" height="14" rx="3.5" fill="none" stroke="#F5F7FA" stroke-width="1.25"/>
+        <rect x="2.2" y="2.2" width="17.5" height="9.6" rx="1.8" fill="#F5F7FA"/>
+        <text x="33" y="11.3" class="pct-dark">74%</text>
+      </g>
+      <g transform="translate(772, 7)">
+        <text x="0" y="11.3" class="sys-dark">88%</text>
+        <rect x="33" y="1.5" width="23" height="11" rx="2.6" fill="none" stroke="#F5F7FA" stroke-width="1.15" opacity="0.75"/>
+        <rect x="57" y="4.5" width="2" height="5" rx="0.8" fill="#F5F7FA" opacity="0.75"/>
+        <rect x="35" y="3.5" width="17" height="7" rx="1.3" fill="#F5F7FA"/>
+        <path d="M74,10.5 L77,13 L80,10.5 M71.5,8 C74.5,5.3 79.5,5.3 82.5,8 M69,5.5 C73.5,1.8 80.5,1.8 85,5.5" fill="none" stroke="#F5F7FA" stroke-width="1.35" stroke-linecap="round"/>
+        <text x="98" y="11.3" class="sys-dark">Fri 23:12</text>
+      </g>
+    </g>
+
+    <g transform="translate(24, 114)">
+      <text x="0" y="18" class="label">VARIANT B</text>
+      <rect x="92" y="0" width="900" height="28" rx="6" class="bar-dark"/>
+      <g transform="translate(700, 6)">
+        <path d="M2,0.5 H11.5 L15.5,4.5 V14 C15.5,15 14.8,15.5 13.8,15.5 H2 C1,15.5 0.5,14.8 0.5,13.8 V2.2 C0.5,1.2 1,0.5 2,0.5 Z" fill="none" stroke="#F5F7FA" stroke-width="1.25" stroke-linejoin="round"/>
+        <rect x="4" y="0.7" width="6.5" height="4.2" rx="0.6" fill="none" stroke="#F5F7FA" stroke-width="1"/>
+        <rect x="8.2" y="1.7" width="1.1" height="2.2" fill="#F5F7FA"/>
+        <rect x="3" y="7.5" width="10" height="7.6" rx="1" fill="none" stroke="#F5F7FA" stroke-width="0.9" opacity="0.5"/>
+        <rect x="3.5" y="9.4" width="9" height="5.4" rx="0.5" fill="#F5F7FA"/>
+        <text x="20.5" y="12.3" class="pct-dark">74%</text>
+      </g>
+      <g transform="translate(772, 7)">
+        <text x="0" y="11.3" class="sys-dark">88%</text>
+        <rect x="33" y="1.5" width="23" height="11" rx="2.6" fill="none" stroke="#F5F7FA" stroke-width="1.15" opacity="0.75"/>
+        <rect x="57" y="4.5" width="2" height="5" rx="0.8" fill="#F5F7FA" opacity="0.75"/>
+        <rect x="35" y="3.5" width="17" height="7" rx="1.3" fill="#F5F7FA"/>
+        <path d="M74,10.5 L77,13 L80,10.5 M71.5,8 C74.5,5.3 79.5,5.3 82.5,8 M69,5.5 C73.5,1.8 80.5,1.8 85,5.5" fill="none" stroke="#F5F7FA" stroke-width="1.35" stroke-linecap="round"/>
+        <text x="98" y="11.3" class="sys-dark">Fri 23:12</text>
+      </g>
+    </g>
+
+    <g transform="translate(24, 152)">
+      <text x="0" y="18" class="label">VARIANT C</text>
+      <rect x="92" y="0" width="900" height="28" rx="6" class="bar-dark"/>
+      <g transform="translate(714, 6.5)">
+        <rect x="0" y="0" width="38" height="15" rx="4" fill="#323846" stroke="#F5F7FA" stroke-width="1.15" stroke-opacity="0.7"/>
+        <rect x="1.5" y="1.5" width="25.9" height="12" rx="2.6" fill="#5A647A"/>
+        <text x="19" y="11.1" text-anchor="middle" class="pct-in-dark">74%</text>
+      </g>
+      <g transform="translate(772, 7)">
+        <text x="0" y="11.3" class="sys-dark">88%</text>
+        <rect x="33" y="1.5" width="23" height="11" rx="2.6" fill="none" stroke="#F5F7FA" stroke-width="1.15" opacity="0.75"/>
+        <rect x="57" y="4.5" width="2" height="5" rx="0.8" fill="#F5F7FA" opacity="0.75"/>
+        <rect x="35" y="3.5" width="17" height="7" rx="1.3" fill="#F5F7FA"/>
+        <path d="M74,10.5 L77,13 L80,10.5 M71.5,8 C74.5,5.3 79.5,5.3 82.5,8 M69,5.5 C73.5,1.8 80.5,1.8 85,5.5" fill="none" stroke="#F5F7FA" stroke-width="1.35" stroke-linecap="round"/>
+        <text x="98" y="11.3" class="sys-dark">Fri 23:12</text>
+      </g>
+    </g>
+
+    <g transform="translate(24, 190)">
+      <text x="0" y="18" class="label">VARIANT D</text>
+      <rect x="92" y="0" width="900" height="28" rx="6" class="bar-dark"/>
+      <g transform="translate(722, 6)">
+        <text x="14" y="9.2" text-anchor="middle" class="pct-micro-dark">74%</text>
+        <rect x="0" y="12" width="28" height="4" rx="2" fill="#F5F7FA" opacity="0.22"/>
+        <rect x="0" y="12" width="20.7" height="4" rx="2" fill="#F5F7FA"/>
+      </g>
+      <g transform="translate(772, 7)">
+        <text x="0" y="11.3" class="sys-dark">88%</text>
+        <rect x="33" y="1.5" width="23" height="11" rx="2.6" fill="none" stroke="#F5F7FA" stroke-width="1.15" opacity="0.75"/>
+        <rect x="57" y="4.5" width="2" height="5" rx="0.8" fill="#F5F7FA" opacity="0.75"/>
+        <rect x="35" y="3.5" width="17" height="7" rx="1.3" fill="#F5F7FA"/>
+        <path d="M74,10.5 L77,13 L80,10.5 M71.5,8 C74.5,5.3 79.5,5.3 82.5,8 M69,5.5 C73.5,1.8 80.5,1.8 85,5.5" fill="none" stroke="#F5F7FA" stroke-width="1.35" stroke-linecap="round"/>
+        <text x="98" y="11.3" class="sys-dark">Fri 23:12</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(40, 992)">
+    <rect width="1040" height="92" rx="14" class="card"/>
+    <g transform="translate(24, 28)">
+      <text x="0" y="0" class="note-title">A · Drive Capsule (~62 pt)</text>
+      <text x="0" y="20" class="note-body">Closest to battery metaphor;</text>
+      <text x="0" y="36" class="note-body">widest footprint in menu bar.</text>
+    </g>
+    <g transform="translate(278, 28)">
+      <text x="0" y="0" class="note-title">B · Floppy Diskette (~52 pt)</text>
+      <text x="0" y="20" class="note-body">Unmistakably a disk icon;</text>
+      <text x="0" y="36" class="note-body">distinct from native battery.</text>
+    </g>
+    <g transform="translate(534, 28)">
+      <text x="0" y="0" class="note-title">C · Inline Pill (~38 pt)</text>
+      <text x="0" y="20" class="note-body">Compact; fill behind digits can</text>
+      <text x="0" y="36" class="note-body">lower contrast around ~45–55%.</text>
+    </g>
+    <g transform="translate(790, 28)">
+      <text x="0" y="0" class="note-title">D · Stacked Micro-Bar (~30 pt)</text>
+      <text x="0" y="20" class="note-body">Smallest footprint, clean bar;</text>
+      <text x="0" y="36" class="note-body">no drive silhouette when idle.</text>
+    </g>
+  </g>
+</svg>
