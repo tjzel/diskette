@@ -4,9 +4,15 @@
   <img src="designs/app-icon.png" alt="Diskette app icon" width="128" height="128" />
 </p>
 
-A lightweight macOS menu bar app that shows disk fullness as a 3.5" floppy diskette gauge + percentage, with a Rust core for fast, low-overhead volume and CPU reads and a native AppKit UI.
+A lightweight macOS menu bar app that shows disk fullness as a 3.5" floppy diskette gauge.
 
-See [FEATURES.md](FEATURES.md) for the feature list and [DECISIONS.md](DECISIONS.md) for architectural rationale.
+## Menu Bar Gauge States
+
+| Normal (`< 80%`) | Soft Warning (`>= 80%`) | Hard Warning (`>= 95%`) |
+| :---: | :---: | :---: |
+| ![Normal gauge state](designs/gauge-normal.png) | ![Soft warning gauge state](designs/gauge-soft-warning.png) | ![Hard warning gauge state](designs/gauge-hard-warning.png) |
+
+Thresholds are customizable from **Configure Warnings…** in the dropdown menu. See [FEATURES.md](FEATURES.md) for the feature list and [DECISIONS.md](DECISIONS.md) for architectural rationale.
 
 ## Requirements
 
